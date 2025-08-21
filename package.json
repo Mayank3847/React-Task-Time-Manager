@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "homepage": "https://Mayank3847.github.io/React-Task-Time-Manager",
+
   "scripts": {
     "dev": "vite",
     "build": "vite build",
